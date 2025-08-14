@@ -1,0 +1,168 @@
+
+
+.body{
+
+display: flex;
+position: relative;
+/* border: 1px solid blue; */
+width: 1000px;
+height: 700px;
+margin: auto;
+
+
+}
+
+
+.body .holder:nth-child(1){
+
+    height: 200px;
+    width: 200px;
+    /* border: 1px solid red; */
+    margin: auto;
+    position: absolute;
+    top: 10px;
+    left: 243px;
+
+
+}
+.name{
+
+text-transform: uppercase;
+padding-left: 45px;
+
+}
+
+.holder .imgholder{
+
+overflow: hidden;
+width: 118px;
+height: 121px;
+/* border: 2px solid red; */
+border-radius: 50%;
+margin: auto;
+
+
+
+}
+
+
+.holder .imgholder img{
+
+    height: 100% ;
+
+    width: 100% ;
+    border-radius: 50%;
+    /* padding-left: 40px; */
+    transition: 1s;
+    overflow: hidden;
+
+
+
+}
+
+
+
+.holder .imgholder:hover img{
+
+transform: rotate(360deg);
+
+
+}
+
+.body .holder:nth-child(2){
+
+    height: 200px;
+    width: 200px;
+   position: absolute;
+   top: 10px;
+   left: 514px;
+    /* margin: auto; */
+
+
+}
+
+
+.body .holder:nth-child(3){
+
+    height: 200px;
+    width: 200px;
+   position: absolute;
+   top: 70px;
+   left: 756px;
+
+}
+
+.body .holder:nth-child(4){
+
+    height: 200px;
+    width: 200px;
+    /* border: 1px solid red; */
+    /* margin: auto; */
+    position: absolute;
+    top: 286px;
+    left: 10px;
+
+
+}
+
+.body .holder:nth-child(5){
+
+    height: 200px;
+    width: 200px;
+    /* border: 1px solid red; */
+    /* margin: auto; */
+    position: absolute;
+    top: 502px;
+    left: 10px;
+
+
+}
+
+.body .holder:nth-child(6){
+
+    height: 200px;
+    width: 200px;
+    /* border: 1px solid red; */
+    /* margin: auto; */
+    position: absolute;
+    top: 286px;
+    left: 756px;
+
+
+}
+
+.body .holder:nth-child(7){
+
+    height: 200px;
+    width: 200px;
+    /* border: 1px solid red; */
+    /* margin: auto; */
+    position: absolute;
+    top: 502px;
+    left: 756px;
+
+
+}
+
+
+.body .holder:nth-child(8){
+
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 70px;
+    left: 10px;
+
+}
+
+.car img{
+
+    width: 499px;
+    height: 335px;
+    position: absolute;
+    top: 285px;
+    left: 246px;
+}
+
+
+
